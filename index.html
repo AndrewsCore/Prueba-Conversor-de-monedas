@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Monedas Nacional</title>
+    <!-- llamado de Chart.js para el gráfico -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Llamado el css -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <h1>Conversor de monedas Nacional</h1>
+
+    <div class="contenedor-conversor">
+        <div class="campo-grupo">
+            <label>Pesos CLP</label>
+            <!-- ingreso del monto a convertir -->
+            <input type="number" id="inputMonto" placeholder="Ingrese el monto en CLP">
+        </div>
+        <!-- selector de monedas -->
+        <div class="campo-grupo">
+            <label>Moneda a convertir:</label>
+            <select id="selectMoneda">
+                <option value="" disabled selected>Seleccione moneda</option>
+                <option value="dolar">Dólar</option>
+                <option value="euro">Euro</option>
+                <option value="uf">UF</option>
+                <option value="utm">UTM</option>
+            </select>
+        </div>
+        <!-- Boton buscar -->
+        <button class="btn-buscar" id="btnBuscar">Buscar</button>
+        <!-- Mostrar resultados y errores -->
+        <div class="resultado" id="textoResultado">...</div>
+        <div class="mensaje-error" id="errorContenedor"></div>
+    </div>
+
+    <!-- aquí se muestra el gráfico de Chart.js -->
+    <div class="contenedor-grafico" id="graficoBox">
+        <canvas id="graficoHistorial"></canvas>
+    </div>
+<!-- Llamado del archivo de todo el funcionamiento -->
+<script src="assets/js/funciones.js"></script>
+</body>
+</html>
